@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T11:41:10.990219+00:00",
+  "generated_at": "2026-11-29T11:52:32.488672+00:00",
   "incomplete": false,
   "urls": [
     "https://github.com/rust-bio/rust-bio",
@@ -475,7 +475,7 @@
       "stars": 161,
       "forks": 5,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-11-27T22:33:27Z",
+      "pushed_at": "2026-11-29T00:59:51Z",
       "archived": false,
       "latest_release": {
         "tag": "0.5.5",
@@ -488,7 +488,7 @@
       "stars": 161,
       "forks": 5,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-11-27T22:33:27Z",
+      "pushed_at": "2026-11-29T00:59:51Z",
       "archived": false,
       "latest_release": {
         "tag": "0.5.5",
@@ -553,14 +553,14 @@
       "stars": 473,
       "forks": 111,
       "created_at": "2015-11-07T18:14:13Z",
-      "pushed_at": "2026-11-27T23:36:12Z",
+      "pushed_at": "2026-11-29T08:34:45Z",
       "archived": false,
       "latest_release": {
-        "tag": "bismark-rust-v3.5.0",
-        "published_at": "2026-11-26T15:50:38Z"
+        "tag": "bismark-rust-v3.5.1",
+        "published_at": "2026-11-28T21:59:35Z"
       },
-      "latest_release_at": "2026-11-26T15:50:38Z",
-      "latest_release_tag": "bismark-rust-v3.5.0"
+      "latest_release_at": "2026-11-28T21:59:35Z",
+      "latest_release_tag": "bismark-rust-v3.5.1"
     },
     "FullHuman/orphos": {
       "stars": 31,
@@ -592,7 +592,7 @@
       "stars": 9,
       "forks": 2,
       "created_at": "2026-04-09T00:29:22Z",
-      "pushed_at": "2026-11-28T06:27:56Z",
+      "pushed_at": "2026-11-29T06:20:40Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.0",
@@ -625,7 +625,7 @@
       "stars": 172,
       "forks": 40,
       "created_at": "2026-03-31T12:38:10Z",
-      "pushed_at": "2026-11-19T22:01:36Z",
+      "pushed_at": "2026-11-28T14:53:35Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.6.2",
@@ -763,14 +763,14 @@
       "stars": 17,
       "forks": 1,
       "created_at": "2026-05-21T23:11:24Z",
-      "pushed_at": "2026-11-27T11:31:58Z",
+      "pushed_at": "2026-11-29T06:12:41Z",
       "archived": false,
       "latest_release": {
-        "tag": "v2.1.2",
-        "published_at": "2026-11-27T01:34:57Z"
+        "tag": "v3.0.0",
+        "published_at": "2026-11-28T12:16:14Z"
       },
-      "latest_release_at": "2026-11-27T01:34:57Z",
-      "latest_release_tag": "v2.1.2"
+      "latest_release_at": "2026-11-28T12:16:14Z",
+      "latest_release_tag": "v3.0.0"
     },
     "Sigilweaver/OpenTFRaw": {
       "stars": 19,
@@ -802,7 +802,7 @@
       "stars": 29,
       "forks": 3,
       "created_at": "2026-04-04T15:04:06Z",
-      "pushed_at": "2026-11-28T09:50:46Z",
+      "pushed_at": "2026-11-29T11:35:46Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.31.0",
@@ -962,7 +962,7 @@
       "latest_release_tag": "0.2.1"
     },
     "bacpop/ska.rust": {
-      "stars": 111,
+      "stars": 112,
       "forks": 8,
       "created_at": "2022-11-08T17:02:21Z",
       "pushed_at": "2026-10-20T10:00:34Z",
@@ -1024,7 +1024,7 @@
       "stars": 130,
       "forks": 22,
       "created_at": "2025-03-14T12:35:44Z",
-      "pushed_at": "2026-11-27T20:32:01Z",
+      "pushed_at": "2026-11-29T10:14:10Z",
       "archived": false,
       "latest_release": {
         "tag": "0.20.0",
@@ -1087,7 +1087,7 @@
     },
     "bluenote-1577/skani": {
       "stars": 273,
-      "forks": 15,
+      "forks": 16,
       "created_at": "2022-11-14T21:39:10Z",
       "pushed_at": "2026-10-14T18:07:52Z",
       "archived": false,
@@ -1211,7 +1211,7 @@
     },
     "danielecook/Awesome-Bioinformatics": {
       "stars": 4382,
-      "forks": 759,
+      "forks": 760,
       "created_at": "2014-08-27T00:59:21Z",
       "pushed_at": "2026-09-27T21:38:10Z",
       "archived": false
@@ -1377,7 +1377,7 @@
       "stars": 33,
       "forks": 5,
       "created_at": "2026-02-19T17:19:13Z",
-      "pushed_at": "2026-11-21T10:04:38Z",
+      "pushed_at": "2026-11-29T03:13:39Z",
       "archived": false,
       "latest_release": {
         "tag": "v1.0.0",
@@ -1403,7 +1403,7 @@
       "stars": 63,
       "forks": 5,
       "created_at": "2026-01-24T03:24:46Z",
-      "pushed_at": "2026-11-27T08:45:16Z",
+      "pushed_at": "2026-11-29T11:50:12Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.9.0",
@@ -1455,7 +1455,7 @@
       "stars": 40,
       "forks": 0,
       "created_at": "2025-04-24T18:33:53Z",
-      "pushed_at": "2026-11-25T19:55:13Z",
+      "pushed_at": "2026-11-28T14:25:58Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.1",
@@ -1591,7 +1591,7 @@
     },
     "kaizhang/SnapATAC2": {
       "stars": 331,
-      "forks": 44,
+      "forks": 45,
       "created_at": "2021-12-04T03:09:16Z",
       "pushed_at": "2026-11-02T15:14:03Z",
       "archived": false
@@ -1718,7 +1718,7 @@
       "stars": 46,
       "forks": 17,
       "created_at": "2021-07-03T03:55:35Z",
-      "pushed_at": "2026-11-25T05:14:40Z",
+      "pushed_at": "2026-11-28T17:28:56Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.68.0",
@@ -1966,7 +1966,7 @@
       "stars": 114,
       "forks": 17,
       "created_at": "2024-02-09T22:50:23Z",
-      "pushed_at": "2026-11-27T20:17:23Z",
+      "pushed_at": "2026-11-28T14:03:05Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.0",
@@ -2088,7 +2088,7 @@
     },
     "rust-bio/rust-bio": {
       "stars": 1849,
-      "forks": 225,
+      "forks": 226,
       "created_at": "2015-01-25T16:40:31Z",
       "pushed_at": "2026-11-26T19:58:16Z",
       "archived": false,
@@ -2146,10 +2146,10 @@
       "latest_release_tag": "v4.0.0"
     },
     "rust-unofficial/awesome-rust": {
-      "stars": 60885,
-      "forks": 3855,
+      "stars": 60909,
+      "forks": 3859,
       "created_at": "2014-07-17T10:45:10Z",
-      "pushed_at": "2026-11-28T08:55:42Z",
+      "pushed_at": "2026-11-29T09:32:02Z",
       "archived": false
     },
     "rusteomics/mzcore": {
@@ -2205,7 +2205,7 @@
       "latest_release_tag": "version0.4.14"
     },
     "sharkLoc/rust-in-bioinformatics": {
-      "stars": 143,
+      "stars": 144,
       "forks": 18,
       "created_at": "2024-05-11T06:05:54Z",
       "pushed_at": "2026-11-26T05:57:29Z",
@@ -2356,7 +2356,7 @@
     },
     "stjude-rust-labs/crankshaft": {
       "stars": 61,
-      "forks": 25,
+      "forks": 26,
       "created_at": "2024-09-07T13:35:52Z",
       "pushed_at": "2026-10-06T20:19:22Z",
       "archived": false,
@@ -2368,7 +2368,7 @@
       "latest_release_tag": "crankshaft-v0.12.0"
     },
     "stjude-rust-labs/fq": {
-      "stars": 106,
+      "stars": 107,
       "forks": 7,
       "created_at": "2018-03-12T19:19:06Z",
       "pushed_at": "2026-09-22T21:36:39Z",
@@ -2395,9 +2395,9 @@
     },
     "stjude-rust-labs/sprocket": {
       "stars": 222,
-      "forks": 86,
+      "forks": 87,
       "created_at": "2023-12-17T23:12:08Z",
-      "pushed_at": "2026-11-25T19:50:16Z",
+      "pushed_at": "2026-11-29T05:38:47Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.34.1",
@@ -2505,7 +2505,7 @@
       "latest_release_tag": "v1.0.0"
     },
     "unum-science/FasterFASTA": {
-      "stars": 32,
+      "stars": 33,
       "forks": 2,
       "created_at": "2025-11-15T18:53:27Z",
       "pushed_at": "2026-11-12T22:37:54Z",
@@ -2528,7 +2528,7 @@
       "stars": 7,
       "forks": 0,
       "created_at": "2026-02-12T13:29:58Z",
-      "pushed_at": "2026-11-28T00:53:42Z",
+      "pushed_at": "2026-11-29T01:52:15Z",
       "archived": false,
       "latest_release": {
         "tag": "v2.1.0",
