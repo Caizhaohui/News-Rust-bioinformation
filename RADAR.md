@@ -14,7 +14,7 @@ Crossed a threshold: star jump, new release, or a cold repository pushed.
 
 - [daedalus](https://github.com/David-OConnor/daedalus) — new release 0.5.5 -> 0.5.6
 - [mzdata](https://github.com/mobiusklein/mzdata) — new release v0.68.0 -> v0.69.0
-- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 60909 -> 60937
+- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 60909 -> 60939
 - [Bismark](https://github.com/FelixKrueger/Bismark) — new release bismark-rust-v3.5.1 -> bismark-rust-v3.6.0
 - [molchanica](https://github.com/David-OConnor/molchanica) — new release 0.5.5 -> 0.5.6
 
