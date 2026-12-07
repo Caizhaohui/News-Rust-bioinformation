@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T11:48:57.983206+00:00",
+  "generated_at": "2026-12-07T13:14:50.050594+00:00",
   "incomplete": false,
   "urls": [
     "https://github.com/rust-bio/rust-bio",
@@ -351,14 +351,14 @@
       "stars": 16,
       "forks": 2,
       "created_at": "2025-08-19T05:30:20Z",
-      "pushed_at": "2026-10-12T12:44:38Z",
+      "pushed_at": "2026-12-07T05:48:12Z",
       "archived": false,
       "latest_release": {
-        "tag": "1.0.5",
-        "published_at": "2026-10-12T12:44:38Z"
+        "tag": "1.0.7",
+        "published_at": "2026-12-07T01:53:23Z"
       },
-      "latest_release_at": "2026-10-12T12:44:38Z",
-      "latest_release_tag": "1.0.5"
+      "latest_release_at": "2026-12-07T01:53:23Z",
+      "latest_release_tag": "1.0.7"
     },
     "CDCgov/irma-core": {
       "stars": 13,
@@ -429,7 +429,7 @@
       "stars": 949,
       "forks": 193,
       "created_at": "2015-03-19T22:37:41Z",
-      "pushed_at": "2026-11-30T11:57:08Z",
+      "pushed_at": "2026-12-07T11:54:55Z",
       "archived": false,
       "latest_release": {
         "tag": "v2.12.0",
@@ -475,7 +475,7 @@
       "stars": 163,
       "forks": 5,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-12-06T01:41:21Z",
+      "pushed_at": "2026-12-06T23:15:51Z",
       "archived": false,
       "latest_release": {
         "tag": "0.6.0",
@@ -488,7 +488,7 @@
       "stars": 163,
       "forks": 5,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-12-06T01:41:21Z",
+      "pushed_at": "2026-12-06T23:15:51Z",
       "archived": false,
       "latest_release": {
         "tag": "0.6.0",
@@ -540,7 +540,7 @@
       "stars": 42,
       "forks": 7,
       "created_at": "2025-11-04T03:31:06Z",
-      "pushed_at": "2026-12-03T04:37:07Z",
+      "pushed_at": "2026-12-07T08:49:07Z",
       "archived": false,
       "latest_release": {
         "tag": "v2.0.1",
@@ -553,7 +553,7 @@
       "stars": 473,
       "forks": 111,
       "created_at": "2015-11-07T18:14:13Z",
-      "pushed_at": "2026-11-30T21:36:00Z",
+      "pushed_at": "2026-12-07T08:24:06Z",
       "archived": false,
       "latest_release": {
         "tag": "bismark-rust-v3.6.0",
@@ -592,7 +592,7 @@
       "stars": 9,
       "forks": 2,
       "created_at": "2026-04-09T00:29:22Z",
-      "pushed_at": "2026-12-06T04:43:32Z",
+      "pushed_at": "2026-12-07T03:45:52Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.0",
@@ -736,7 +736,7 @@
       "stars": 907,
       "forks": 43,
       "created_at": "2025-05-05T05:30:19Z",
-      "pushed_at": "2026-11-27T07:50:53Z",
+      "pushed_at": "2026-12-07T09:25:21Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.6.0",
@@ -789,7 +789,7 @@
       "stars": 36,
       "forks": 3,
       "created_at": "2026-03-26T14:24:51Z",
-      "pushed_at": "2026-12-02T20:26:37Z",
+      "pushed_at": "2026-12-07T13:06:44Z",
       "archived": false,
       "latest_release": {
         "tag": "seqair-v0.11.1",
@@ -802,14 +802,14 @@
       "stars": 30,
       "forks": 3,
       "created_at": "2026-04-04T15:04:06Z",
-      "pushed_at": "2026-12-06T11:47:36Z",
+      "pushed_at": "2026-12-07T12:56:28Z",
       "archived": false,
       "latest_release": {
-        "tag": "v0.32.0",
-        "published_at": "2026-12-03T15:01:54Z"
+        "tag": "v0.33.0",
+        "published_at": "2026-12-07T01:57:27Z"
       },
-      "latest_release_at": "2026-12-03T15:01:54Z",
-      "latest_release_tag": "v0.32.0"
+      "latest_release_at": "2026-12-07T01:57:27Z",
+      "latest_release_tag": "v0.33.0"
     },
     "alejandrogzi/bed2gtf": {
       "stars": 21,
@@ -965,7 +965,7 @@
       "stars": 113,
       "forks": 8,
       "created_at": "2022-11-08T17:02:21Z",
-      "pushed_at": "2026-12-02T11:32:06Z",
+      "pushed_at": "2026-12-07T11:29:53Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.1",
@@ -1004,7 +1004,7 @@
       "stars": 16,
       "forks": 2,
       "created_at": "2021-02-12T10:15:52Z",
-      "pushed_at": "2026-11-26T23:13:57Z",
+      "pushed_at": "2026-12-07T11:50:40Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.2.0",
@@ -1024,7 +1024,7 @@
       "stars": 130,
       "forks": 22,
       "created_at": "2025-03-14T12:35:44Z",
-      "pushed_at": "2026-12-03T15:31:53Z",
+      "pushed_at": "2026-12-07T10:05:27Z",
       "archived": false,
       "latest_release": {
         "tag": "0.20.0",
@@ -1076,14 +1076,14 @@
       "stars": 76,
       "forks": 9,
       "created_at": "2025-11-04T22:47:59Z",
-      "pushed_at": "2026-11-20T17:15:36Z",
+      "pushed_at": "2026-12-06T23:55:48Z",
       "archived": false,
       "latest_release": {
-        "tag": "v0.9.0",
-        "published_at": "2026-11-20T17:15:36Z"
+        "tag": "v0.9.1",
+        "published_at": "2026-12-06T23:55:49Z"
       },
-      "latest_release_at": "2026-11-20T17:15:36Z",
-      "latest_release_tag": "v0.9.0"
+      "latest_release_at": "2026-12-06T23:55:49Z",
+      "latest_release_tag": "v0.9.1"
     },
     "bluenote-1577/skani": {
       "stars": 274,
@@ -1099,16 +1099,16 @@
       "latest_release_tag": "latest"
     },
     "bluenote-1577/sylph": {
-      "stars": 339,
+      "stars": 340,
       "forks": 22,
       "created_at": "2023-05-06T06:54:01Z",
-      "pushed_at": "2026-12-04T19:10:39Z",
+      "pushed_at": "2026-12-07T00:24:58Z",
       "archived": false,
       "latest_release": {
         "tag": "latest",
-        "published_at": "2026-09-14T02:30:13Z"
+        "published_at": "2026-12-06T21:12:56Z"
       },
-      "latest_release_at": "2026-09-14T02:30:13Z",
+      "latest_release_at": "2026-12-06T21:12:56Z",
       "latest_release_tag": "latest"
     },
     "brentp/echtvar": {
@@ -1167,7 +1167,7 @@
       "stars": 141,
       "forks": 14,
       "created_at": "2022-02-11T09:04:48Z",
-      "pushed_at": "2026-11-17T13:55:02Z",
+      "pushed_at": "2026-12-07T10:39:07Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.3",
@@ -1210,10 +1210,10 @@
       "archived": false
     },
     "danielecook/Awesome-Bioinformatics": {
-      "stars": 4386,
-      "forks": 765,
+      "stars": 4387,
+      "forks": 767,
       "created_at": "2014-08-27T00:59:21Z",
-      "pushed_at": "2026-09-27T21:38:10Z",
+      "pushed_at": "2026-12-06T20:40:44Z",
       "archived": false
     },
     "dcjones/coitrees": {
@@ -1264,7 +1264,7 @@
     },
     "douweschulte/pdbtbx": {
       "stars": 74,
-      "forks": 20,
+      "forks": 21,
       "created_at": "2020-12-30T21:43:05Z",
       "pushed_at": "2026-06-20T10:32:25Z",
       "archived": false,
@@ -1377,7 +1377,7 @@
       "stars": 33,
       "forks": 5,
       "created_at": "2026-02-19T17:19:13Z",
-      "pushed_at": "2026-12-06T04:28:36Z",
+      "pushed_at": "2026-12-07T08:28:12Z",
       "archived": false,
       "latest_release": {
         "tag": "v1.0.0",
@@ -1403,7 +1403,7 @@
       "stars": 63,
       "forks": 6,
       "created_at": "2026-01-24T03:24:46Z",
-      "pushed_at": "2026-12-06T07:26:59Z",
+      "pushed_at": "2026-12-07T08:03:56Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.9.0",
@@ -1718,14 +1718,14 @@
       "stars": 46,
       "forks": 19,
       "created_at": "2021-07-03T03:55:35Z",
-      "pushed_at": "2026-12-05T03:30:25Z",
+      "pushed_at": "2026-12-07T03:27:14Z",
       "archived": false,
       "latest_release": {
-        "tag": "v0.69.1",
-        "published_at": "2026-12-04T00:27:18Z"
+        "tag": "v0.70.0",
+        "published_at": "2026-12-07T03:27:57Z"
       },
-      "latest_release_at": "2026-12-04T00:27:18Z",
-      "latest_release_tag": "v0.69.1"
+      "latest_release_at": "2026-12-07T03:27:57Z",
+      "latest_release_tag": "v0.70.0"
     },
     "mpieva/mapAD": {
       "stars": 22,
@@ -1966,7 +1966,7 @@
       "stars": 114,
       "forks": 17,
       "created_at": "2024-02-09T22:50:23Z",
-      "pushed_at": "2026-12-06T01:35:22Z",
+      "pushed_at": "2026-12-07T04:35:34Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.0",
@@ -2051,7 +2051,7 @@
       "stars": 86,
       "forks": 6,
       "created_at": "2026-04-12T18:47:45Z",
-      "pushed_at": "2026-11-30T15:52:34Z",
+      "pushed_at": "2026-12-07T13:07:52Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.10.1",
@@ -2087,10 +2087,10 @@
       "latest_release_tag": "v0.7.1"
     },
     "rust-bio/rust-bio": {
-      "stars": 1851,
+      "stars": 1852,
       "forks": 228,
       "created_at": "2015-01-25T16:40:31Z",
-      "pushed_at": "2026-11-26T19:58:16Z",
+      "pushed_at": "2026-12-07T04:52:00Z",
       "archived": false,
       "latest_release": {
         "tag": "v4.2.2",
@@ -2146,10 +2146,10 @@
       "latest_release_tag": "v4.0.0"
     },
     "rust-unofficial/awesome-rust": {
-      "stars": 61133,
-      "forks": 3895,
+      "stars": 61170,
+      "forks": 3902,
       "created_at": "2014-07-17T10:45:10Z",
-      "pushed_at": "2026-12-06T09:40:14Z",
+      "pushed_at": "2026-12-07T08:46:30Z",
       "archived": false
     },
     "rusteomics/mzcore": {
@@ -2182,7 +2182,7 @@
       "stars": 143,
       "forks": 8,
       "created_at": "2026-02-12T08:49:46Z",
-      "pushed_at": "2026-12-04T18:48:37Z",
+      "pushed_at": "2026-12-06T17:44:57Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.2.1",
@@ -2397,7 +2397,7 @@
       "stars": 223,
       "forks": 88,
       "created_at": "2023-12-17T23:12:08Z",
-      "pushed_at": "2026-12-04T17:26:21Z",
+      "pushed_at": "2026-12-07T13:06:58Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.34.1",
@@ -2436,7 +2436,7 @@
       "stars": 52,
       "forks": 3,
       "created_at": "2022-12-20T10:48:29Z",
-      "pushed_at": "2026-12-02T13:03:35Z",
+      "pushed_at": "2026-12-07T07:40:26Z",
       "archived": false,
       "latest_release": {
         "tag": "v1.8.1",
@@ -2604,7 +2604,7 @@
       "latest_release_tag": "v1.5.0"
     },
     "wdecoster/chopper": {
-      "stars": 264,
+      "stars": 263,
       "forks": 17,
       "created_at": "2020-08-19T09:45:52Z",
       "pushed_at": "2026-12-01T14:29:31Z",
