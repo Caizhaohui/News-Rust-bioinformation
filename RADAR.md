@@ -15,9 +15,10 @@ Crossed a threshold: star jump, new release, or a cold repository pushed.
 - [sylph](https://github.com/bluenote-1577/sylph) — new release latest
 - [mzdata](https://github.com/mobiusklein/mzdata) — new release v0.69.1 -> v0.70.0
 - [oxo-flow](https://github.com/Traitome/oxo-flow) — new release v0.32.0 -> v0.33.0
-- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 61133 -> 61170
+- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 61133 -> 61171
 - [savont](https://github.com/bluenote-1577/savont) — new release v0.9.0 -> v0.9.1
 - [CycSim](https://github.com/BioEarthDigital/CycSim) — new release 1.0.5 -> 1.0.7
+- [seqair](https://github.com/Softleif/seqair) — new release seqair-v0.11.1 -> seqair-v0.11.2
 
 ## Possibly stale
 

@@ -66,6 +66,7 @@ Latest software releases and version tags across cataloged tools.
 
 | Project | Version | Released | Primary Area | Activity |
 |---|---|---|---|---|
+| [seqair](https://github.com/Softleif/seqair) | `seqair-v0.11.2` | 2026-12-07 | Sequence IO and Formats | 🟢 |
 | [mzdata](https://github.com/mobiusklein/mzdata) | `v0.70.0` | 2026-12-07 | Proteomics and Structure | 🟢 |
 | [oxo-flow](https://github.com/Traitome/oxo-flow) | `v0.33.0` | 2026-12-07 | Workflows and Infrastructure | 🟢 |
 | [CycSim](https://github.com/BioEarthDigital/CycSim) | `1.0.7` | 2026-12-07 | Long Reads | 🟢 |
@@ -73,7 +74,6 @@ Latest software releases and version tags across cataloged tools.
 | [sylph](https://github.com/bluenote-1577/sylph) | `latest` | 2026-12-06 | Metagenomics | 🟢 |
 | [STRdust](https://github.com/wdecoster/STRdust) | `v1.5.0` | 2026-12-06 | Long Reads | 🟢 |
 | [daedalus](https://github.com/David-OConnor/daedalus) | `0.6.0` | 2026-12-05 | Proteomics and Structure | 🟢 |
-| [molchanica](https://github.com/David-OConnor/molchanica) | `0.6.0` | 2026-12-05 | Visualization | 🟢 |
 
 ## 🌱 Emerging Projects
 
@@ -379,7 +379,7 @@ Python packages and hybrid ecosystems accelerated by high-performance Rust cores
 
 ## 📚 Learning Resources
 
-- **[awesome-rust](https://github.com/rust-unofficial/awesome-rust)** — General awesome list for Rust, including a short Bioinformatics section. `🟢 Active` `★ 61170`
+- **[awesome-rust](https://github.com/rust-unofficial/awesome-rust)** — General awesome list for Rust, including a short Bioinformatics section. `🟢 Active` `★ 61171`
 - **[Awesome Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics)** — Language-agnostic curated list of bioinformatics software. `🟢 Active` `★ 4387`
 - **[rust-in-bioinformatics](https://github.com/sharkLoc/rust-in-bioinformatics)** — Collection of genomics software tools written in Rust. `🟢 Active` `★ 145`
 - **[Rust-Bio documentation](https://rust-bio.github.io/)** — Project site and documentation for the Rust-Bio ecosystem. `🔴 Inactive` `★ 1`
