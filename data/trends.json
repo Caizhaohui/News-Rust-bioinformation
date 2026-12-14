@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:04:39Z",
+  "generated_at": "2026-12-14T20:12:03Z",
   "repositories": {
     "10XGenomics/cellranger": {
       "stars_7d": 0,
@@ -128,7 +128,7 @@
       "trend": "quiet"
     },
     "COMBINE-lab/simpleaf": {
-      "stars_7d": 2,
+      "stars_7d": 3,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -1115,7 +1115,7 @@
       "trend": "quiet"
     },
     "rust-unofficial/awesome-rust": {
-      "stars_7d": 254,
+      "stars_7d": 256,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,

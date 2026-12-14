@@ -13,7 +13,8 @@ _None._
 Crossed a threshold: star jump, new release, or a cold repository pushed.
 
 - [oxo-flow](https://github.com/Traitome/oxo-flow) — new release v0.35.0 -> v0.35.1
-- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 61362 -> 61425
+- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 61362 -> 61427
+- [STRdust](https://github.com/wdecoster/STRdust) — new release v1.6.0 -> v1.7.0
 
 ## Possibly stale
 
