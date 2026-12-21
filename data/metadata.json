@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T10:28:29.409252+00:00",
+  "generated_at": "2026-12-21T11:20:58.956391+00:00",
   "incomplete": false,
   "urls": [
     "https://github.com/rust-bio/rust-bio",
@@ -2149,7 +2149,7 @@
       "stars": 61736,
       "forks": 3993,
       "created_at": "2014-07-17T10:45:10Z",
-      "pushed_at": "2026-12-21T08:21:43Z",
+      "pushed_at": "2026-12-21T11:13:36Z",
       "archived": false
     },
     "rusteomics/mzcore": {
