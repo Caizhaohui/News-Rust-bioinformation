@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T10:15:45.140038+00:00",
+  "generated_at": "2026-12-25T10:24:54.591519+00:00",
   "incomplete": false,
   "urls": [
     "https://github.com/rust-bio/rust-bio",
@@ -426,7 +426,7 @@
       "latest_release_tag": "v0.26.0"
     },
     "COMBINE-lab/salmon": {
-      "stars": 952,
+      "stars": 953,
       "forks": 192,
       "created_at": "2015-03-19T22:37:41Z",
       "pushed_at": "2026-12-21T11:55:10Z",
@@ -475,7 +475,7 @@
       "stars": 164,
       "forks": 4,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-12-24T02:24:19Z",
+      "pushed_at": "2026-12-24T23:20:46Z",
       "archived": false,
       "latest_release": {
         "tag": "0.6.1",
@@ -488,7 +488,7 @@
       "stars": 164,
       "forks": 4,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-12-24T02:24:19Z",
+      "pushed_at": "2026-12-24T23:20:46Z",
       "archived": false,
       "latest_release": {
         "tag": "0.6.1",
@@ -707,7 +707,7 @@
       "latest_release_tag": "v0.3.1"
     },
     "PacificBiosciences/trgt": {
-      "stars": 146,
+      "stars": 147,
       "forks": 19,
       "created_at": "2022-04-01T23:53:36Z",
       "pushed_at": "2026-12-22T11:07:18Z",
@@ -802,7 +802,7 @@
       "stars": 37,
       "forks": 4,
       "created_at": "2026-04-04T15:04:06Z",
-      "pushed_at": "2026-12-22T12:18:18Z",
+      "pushed_at": "2026-12-25T04:11:14Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.38.1",
@@ -1165,7 +1165,7 @@
     },
     "codialab/panacus": {
       "stars": 141,
-      "forks": 14,
+      "forks": 15,
       "created_at": "2022-02-11T09:04:48Z",
       "pushed_at": "2026-12-07T10:39:07Z",
       "archived": false,
@@ -1210,8 +1210,8 @@
       "archived": false
     },
     "danielecook/Awesome-Bioinformatics": {
-      "stars": 4401,
-      "forks": 776,
+      "stars": 4402,
+      "forks": 777,
       "created_at": "2014-08-27T00:59:21Z",
       "pushed_at": "2026-12-13T16:47:02Z",
       "archived": false
@@ -1375,7 +1375,7 @@
     },
     "fulcrumgenomics/ferro-hgvs": {
       "stars": 33,
-      "forks": 6,
+      "forks": 5,
       "created_at": "2026-02-19T17:19:13Z",
       "pushed_at": "2026-12-24T03:34:09Z",
       "archived": false,
@@ -1390,7 +1390,7 @@
       "stars": 9,
       "forks": 0,
       "created_at": "2026-03-02T16:06:19Z",
-      "pushed_at": "2026-12-17T13:33:25Z",
+      "pushed_at": "2026-12-24T13:33:20Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.2.1",
@@ -1718,7 +1718,7 @@
       "stars": 48,
       "forks": 21,
       "created_at": "2021-07-03T03:55:35Z",
-      "pushed_at": "2026-12-22T04:37:22Z",
+      "pushed_at": "2026-12-25T04:11:02Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.71.0",
@@ -2051,7 +2051,7 @@
       "stars": 91,
       "forks": 6,
       "created_at": "2026-04-12T18:47:45Z",
-      "pushed_at": "2026-12-23T17:42:55Z",
+      "pushed_at": "2026-12-25T02:41:37Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.13.0",
@@ -2088,7 +2088,7 @@
     },
     "rust-bio/rust-bio": {
       "stars": 1851,
-      "forks": 228,
+      "forks": 229,
       "created_at": "2015-01-25T16:40:31Z",
       "pushed_at": "2026-12-09T15:47:46Z",
       "archived": false,
@@ -2146,10 +2146,10 @@
       "latest_release_tag": "v4.0.0"
     },
     "rust-unofficial/awesome-rust": {
-      "stars": 61841,
-      "forks": 4009,
+      "stars": 61871,
+      "forks": 4016,
       "created_at": "2014-07-17T10:45:10Z",
-      "pushed_at": "2026-12-24T09:51:43Z",
+      "pushed_at": "2026-12-25T09:06:00Z",
       "archived": false
     },
     "rusteomics/mzcore": {
@@ -2395,7 +2395,7 @@
     },
     "stjude-rust-labs/sprocket": {
       "stars": 223,
-      "forks": 93,
+      "forks": 94,
       "created_at": "2023-12-17T23:12:08Z",
       "pushed_at": "2026-12-23T17:59:38Z",
       "archived": false,
