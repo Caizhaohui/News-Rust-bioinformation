@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T09:52:02.641352+00:00",
+  "generated_at": "2026-12-27T10:12:13.547592+00:00",
   "incomplete": false,
   "urls": [
     "https://github.com/rust-bio/rust-bio",
@@ -270,7 +270,7 @@
       "latest_release_tag": "v0.7.0"
     },
     "ArcInstitute/binseq": {
-      "stars": 111,
+      "stars": 113,
       "forks": 9,
       "created_at": "2024-12-21T21:22:29Z",
       "pushed_at": "2026-08-26T22:36:40Z",
@@ -475,27 +475,27 @@
       "stars": 165,
       "forks": 4,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-12-25T16:09:17Z",
+      "pushed_at": "2026-12-26T19:56:14Z",
       "archived": false,
       "latest_release": {
-        "tag": "0.6.1",
-        "published_at": "2026-12-10T02:40:21Z"
+        "tag": "0.6.2",
+        "published_at": "2026-12-26T14:40:15Z"
       },
-      "latest_release_at": "2026-12-10T02:40:21Z",
-      "latest_release_tag": "0.6.1"
+      "latest_release_at": "2026-12-26T14:40:15Z",
+      "latest_release_tag": "0.6.2"
     },
     "David-OConnor/molchanica": {
       "stars": 165,
       "forks": 4,
       "created_at": "2025-01-28T02:21:13Z",
-      "pushed_at": "2026-12-25T16:09:17Z",
+      "pushed_at": "2026-12-26T19:56:14Z",
       "archived": false,
       "latest_release": {
-        "tag": "0.6.1",
-        "published_at": "2026-12-10T02:40:21Z"
+        "tag": "0.6.2",
+        "published_at": "2026-12-26T14:40:15Z"
       },
-      "latest_release_at": "2026-12-10T02:40:21Z",
-      "latest_release_tag": "0.6.1"
+      "latest_release_at": "2026-12-26T14:40:15Z",
+      "latest_release_tag": "0.6.2"
     },
     "David-OConnor/plascad": {
       "stars": 147,
@@ -563,10 +563,10 @@
       "latest_release_tag": "bismark-rust-v3.6.0"
     },
     "FullHuman/orphos": {
-      "stars": 31,
+      "stars": 32,
       "forks": 2,
       "created_at": "2025-10-26T19:56:38Z",
-      "pushed_at": "2026-12-24T09:57:46Z",
+      "pushed_at": "2026-12-26T18:04:00Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.6.0",
@@ -763,7 +763,7 @@
       "stars": 17,
       "forks": 1,
       "created_at": "2026-05-21T23:11:24Z",
-      "pushed_at": "2026-12-20T02:49:30Z",
+      "pushed_at": "2026-12-27T06:12:20Z",
       "archived": false,
       "latest_release": {
         "tag": "v3.0.0",
@@ -776,7 +776,7 @@
       "stars": 19,
       "forks": 6,
       "created_at": "2026-05-16T18:52:59Z",
-      "pushed_at": "2026-12-20T21:02:51Z",
+      "pushed_at": "2026-12-27T03:25:32Z",
       "archived": false,
       "latest_release": {
         "tag": "v4.0.0",
@@ -802,7 +802,7 @@
       "stars": 37,
       "forks": 4,
       "created_at": "2026-04-04T15:04:06Z",
-      "pushed_at": "2026-12-26T09:07:41Z",
+      "pushed_at": "2026-12-27T09:45:46Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.38.1",
@@ -1113,7 +1113,7 @@
     },
     "brentp/echtvar": {
       "stars": 169,
-      "forks": 18,
+      "forks": 19,
       "created_at": "2021-11-22T12:37:52Z",
       "pushed_at": "2026-12-14T21:02:13Z",
       "archived": false,
@@ -1210,8 +1210,8 @@
       "archived": false
     },
     "danielecook/Awesome-Bioinformatics": {
-      "stars": 4404,
-      "forks": 778,
+      "stars": 4406,
+      "forks": 777,
       "created_at": "2014-08-27T00:59:21Z",
       "pushed_at": "2026-12-13T16:47:02Z",
       "archived": false
@@ -1364,7 +1364,7 @@
       "stars": 31,
       "forks": 1,
       "created_at": "2026-04-21T20:02:37Z",
-      "pushed_at": "2026-11-30T17:13:10Z",
+      "pushed_at": "2026-12-26T20:04:44Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.3.0",
@@ -1377,7 +1377,7 @@
       "stars": 33,
       "forks": 5,
       "created_at": "2026-02-19T17:19:13Z",
-      "pushed_at": "2026-12-24T03:34:09Z",
+      "pushed_at": "2026-12-26T10:04:11Z",
       "archived": false,
       "latest_release": {
         "tag": "v1.1.0",
@@ -1400,10 +1400,10 @@
       "latest_release_tag": "v0.2.1"
     },
     "fulcrumgenomics/fgumi": {
-      "stars": 66,
-      "forks": 6,
+      "stars": 67,
+      "forks": 7,
       "created_at": "2026-01-24T03:24:46Z",
-      "pushed_at": "2026-12-24T05:34:25Z",
+      "pushed_at": "2026-12-26T20:12:13Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.9.0",
@@ -1493,7 +1493,7 @@
     },
     "huangnengCSU/longcallR": {
       "stars": 98,
-      "forks": 8,
+      "forks": 7,
       "created_at": "2023-07-12T00:03:39Z",
       "pushed_at": "2026-08-02T19:17:12Z",
       "archived": false,
@@ -1586,7 +1586,7 @@
       "stars": 4,
       "forks": 4,
       "created_at": "2024-10-29T16:17:21Z",
-      "pushed_at": "2026-12-23T20:14:49Z",
+      "pushed_at": "2026-12-26T19:47:44Z",
       "archived": false
     },
     "kaizhang/SnapATAC2": {
@@ -1966,7 +1966,7 @@
       "stars": 114,
       "forks": 17,
       "created_at": "2024-02-09T22:50:23Z",
-      "pushed_at": "2026-12-22T20:21:57Z",
+      "pushed_at": "2026-12-27T09:36:19Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.5.0",
@@ -2051,7 +2051,7 @@
       "stars": 91,
       "forks": 6,
       "created_at": "2026-04-12T18:47:45Z",
-      "pushed_at": "2026-12-25T22:23:24Z",
+      "pushed_at": "2026-12-26T21:23:08Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.14.0",
@@ -2121,7 +2121,7 @@
     },
     "rust-bio/rust-htslib": {
       "stars": 377,
-      "forks": 99,
+      "forks": 100,
       "created_at": "2015-02-12T10:48:32Z",
       "pushed_at": "2026-12-22T12:57:33Z",
       "archived": false,
@@ -2146,17 +2146,17 @@
       "latest_release_tag": "v4.0.0"
     },
     "rust-unofficial/awesome-rust": {
-      "stars": 61906,
-      "forks": 4021,
+      "stars": 61937,
+      "forks": 4030,
       "created_at": "2014-07-17T10:45:10Z",
-      "pushed_at": "2026-12-26T08:28:50Z",
+      "pushed_at": "2026-12-27T08:51:34Z",
       "archived": false
     },
     "rusteomics/mzcore": {
       "stars": 55,
       "forks": 13,
       "created_at": "2023-02-21T21:58:24Z",
-      "pushed_at": "2026-12-24T10:00:00Z",
+      "pushed_at": "2026-12-26T13:42:13Z",
       "archived": false,
       "latest_release": {
         "tag": "mzident-0.2.1",
@@ -2265,16 +2265,16 @@
     },
     "sourmash-bio/sourmash": {
       "stars": 564,
-      "forks": 103,
+      "forks": 104,
       "created_at": "2016-04-09T17:35:30Z",
-      "pushed_at": "2026-12-26T02:32:01Z",
+      "pushed_at": "2026-12-26T22:53:19Z",
       "archived": false,
       "latest_release": {
-        "tag": "v4.9.4",
-        "published_at": "2025-08-07T16:06:11Z"
+        "tag": "v4.10.0",
+        "published_at": "2026-12-26T20:13:38Z"
       },
-      "latest_release_at": "2025-08-07T16:06:11Z",
-      "latest_release_tag": "v4.9.4"
+      "latest_release_at": "2026-12-26T20:13:38Z",
+      "latest_release_tag": "v4.10.0"
     },
     "sstadick/perbase": {
       "stars": 153,
@@ -2291,7 +2291,7 @@
     },
     "sstadick/rust-lapper": {
       "stars": 71,
-      "forks": 11,
+      "forks": 12,
       "created_at": "2019-08-30T01:49:52Z",
       "pushed_at": "2026-11-10T20:02:35Z",
       "archived": false,
@@ -2528,7 +2528,7 @@
       "stars": 7,
       "forks": 1,
       "created_at": "2026-02-12T13:29:58Z",
-      "pushed_at": "2026-12-26T00:19:10Z",
+      "pushed_at": "2026-12-26T18:44:13Z",
       "archived": false,
       "latest_release": {
         "tag": "v2.1.0",
@@ -2604,7 +2604,7 @@
       "latest_release_tag": "v1.7.1"
     },
     "wdecoster/chopper": {
-      "stars": 265,
+      "stars": 266,
       "forks": 17,
       "created_at": "2020-08-19T09:45:52Z",
       "pushed_at": "2026-12-01T14:29:31Z",
@@ -2617,7 +2617,7 @@
       "latest_release_tag": "v0.15.0"
     },
     "wdecoster/cramino": {
-      "stars": 193,
+      "stars": 194,
       "forks": 15,
       "created_at": "2022-09-05T21:00:50Z",
       "pushed_at": "2026-12-18T09:33:47Z",
@@ -2692,7 +2692,7 @@
       "stars": 412,
       "forks": 42,
       "created_at": "2017-12-23T11:43:13Z",
-      "pushed_at": "2026-12-14T00:16:02Z",
+      "pushed_at": "2026-12-26T13:40:47Z",
       "archived": false,
       "latest_release": {
         "tag": "v0.8.0",
@@ -2731,7 +2731,7 @@
       "stars": 14,
       "forks": 1,
       "created_at": "2024-02-13T18:33:43Z",
-      "pushed_at": "2026-12-21T15:53:13Z",
+      "pushed_at": "2026-12-26T17:09:00Z",
       "archived": false,
       "latest_release": {
         "tag": "py-cli-v1.3.3",
