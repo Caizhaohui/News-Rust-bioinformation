@@ -12,7 +12,7 @@ _None._
 
 Crossed a threshold: star jump, new release, or a cold repository pushed.
 
-- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 61937 -> 61966
+- [awesome-rust](https://github.com/rust-unofficial/awesome-rust) — stars 61937 -> 61967
 
 ## Possibly stale
 
