@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:12:13Z",
+  "generated_at": "2026-12-28T11:20:21Z",
   "repositories": {
     "10XGenomics/cellranger": {
       "stars_7d": 0,
@@ -23,7 +23,7 @@
       "trend": "quiet"
     },
     "38/d4-format": {
-      "stars_7d": 0,
+      "stars_7d": 1,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -100,7 +100,7 @@
       "trend": "quiet"
     },
     "COMBINE-lab/alevin-fry": {
-      "stars_7d": 0,
+      "stars_7d": 1,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -128,7 +128,7 @@
       "trend": "quiet"
     },
     "COMBINE-lab/simpleaf": {
-      "stars_7d": 0,
+      "stars_7d": 1,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -233,7 +233,7 @@
       "trend": "quiet"
     },
     "Huang-lab/fastVEP": {
-      "stars_7d": 2,
+      "stars_7d": 1,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -520,7 +520,7 @@
       "trend": "quiet"
     },
     "brentp/vcfexpress": {
-      "stars_7d": 4,
+      "stars_7d": 0,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -569,7 +569,7 @@
       "trend": "quiet"
     },
     "danielecook/Awesome-Bioinformatics": {
-      "stars_7d": 6,
+      "stars_7d": 7,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -590,7 +590,7 @@
       "trend": "quiet"
     },
     "dietvin/fishnet": {
-      "stars_7d": 1,
+      "stars_7d": 0,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -751,7 +751,7 @@
       "trend": "quiet"
     },
     "jackh726/bigtools": {
-      "stars_7d": 0,
+      "stars_7d": 1,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -814,7 +814,7 @@
       "trend": "quiet"
     },
     "logannye/rosalind": {
-      "stars_7d": 0,
+      "stars_7d": 1,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -926,7 +926,7 @@
       "trend": "quiet"
     },
     "nextstrain/nextclade": {
-      "stars_7d": 1,
+      "stars_7d": 0,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -1059,7 +1059,7 @@
       "trend": "quiet"
     },
     "rnabioco/sracha-rs": {
-      "stars_7d": 2,
+      "stars_7d": 1,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -1073,7 +1073,7 @@
       "trend": "quiet"
     },
     "rrwick/Polypolish": {
-      "stars_7d": 1,
+      "stars_7d": 2,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -1115,7 +1115,7 @@
       "trend": "quiet"
     },
     "rust-unofficial/awesome-rust": {
-      "stars_7d": 259,
+      "stars_7d": 230,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
@@ -1381,7 +1381,7 @@
       "trend": "quiet"
     },
     "wdecoster/chopper": {
-      "stars_7d": 1,
+      "stars_7d": 2,
       "stars_30d": 0,
       "stars_90d": 0,
       "growth_30d": 0.0,
