@@ -9,7 +9,7 @@ A continuously updated catalog and ecosystem radar for Rust libraries, applicati
 
 > Automatically tracks repository activity, releases, ecosystem trends, and emerging projects.
 
-**Projects:** 211 · **Active:** 133 · **Pure Rust:** 5 · **Rust × Python:** 3 · **Updated:** 2026-12-28
+**Projects:** 211 · **Active:** 133 · **Pure Rust:** 5 · **Rust × Python:** 3 · **Updated:** 2026-12-29
 
 ## Contents
 
@@ -66,14 +66,14 @@ Latest software releases and version tags across cataloged tools.
 
 | Project | Version | Released | Primary Area | Activity |
 |---|---|---|---|---|
+| [mzdata](https://github.com/mobiusklein/mzdata) | `v0.72.0` | 2026-12-28 | Proteomics and Structure | 🟢 |
+| [alevin-fry](https://github.com/COMBINE-lab/alevin-fry) | `v0.21.1` | 2026-12-28 | Single-cell and RNA | 🟢 |
 | [sourmash](https://github.com/sourmash-bio/sourmash) | `v4.10.0` | 2026-12-26 | Metagenomics | 🟢 |
 | [daedalus](https://github.com/David-OConnor/daedalus) | `0.6.2` | 2026-12-26 | Proteomics and Structure | 🟢 |
 | [molchanica](https://github.com/David-OConnor/molchanica) | `0.6.2` | 2026-12-26 | Visualization | 🟢 |
 | [sracha-rs](https://github.com/rnabioco/sracha-rs) | `v0.14.0` | 2026-12-25 | Sequence IO and Formats | 🟢 |
 | [orphos](https://github.com/FullHuman/orphos) | `v0.6.0` | 2026-12-23 | Genome Annotation | 🟢 |
 | [nextclade](https://github.com/nextstrain/nextclade) | `3.31.0` | 2026-12-22 | Workflows and Infrastructure | 🟢 |
-| [rust-htslib](https://github.com/rust-bio/rust-htslib) | `v2.0.0` | 2026-12-22 | Core Libraries | 🟢 |
-| [oxo-flow](https://github.com/Traitome/oxo-flow) | `v0.38.1` | 2026-12-22 | Workflows and Infrastructure | 🟢 |
 
 ## 🌱 Emerging Projects
 
@@ -90,7 +90,7 @@ Recently active Rust bioinformatics projects that are still relatively new or un
 | [barbell](https://github.com/rickbeeloo/barbell) | Long Reads | 110 | 🟢 | Fast Nanopore demultiplexing. |
 | [lrge](https://github.com/mbhall88/lrge) | Long Reads | 99 | 🟢 | Genome size estimation from long-read overlaps. |
 | [vcfexpress](https://github.com/brentp/vcfexpress) | Variants and Annotation | 99 | 🟢 | Expression language for querying and rewriting VCFs. |
-| [sracha-rs](https://github.com/rnabioco/sracha-rs) | Sequence IO and Formats | 91 | 🟢 | Rust-based helpers around NCBI SRA tools. |
+| [sracha-rs](https://github.com/rnabioco/sracha-rs) | Sequence IO and Formats | 94 | 🟢 | Rust-based helpers around NCBI SRA tools. |
 | [odon](https://github.com/alexcoulton/odon) | Visualization | 79 | 🟢 | Ultra-fast spatial proteomics viewer for OME-Zarr data. |
 | [savont](https://github.com/bluenote-1577/savont) | Metagenomics | 76 | 🟢 | Calls amplicon sequence variants from 16S ONT and PacBio HiFi reads. |
 
@@ -330,8 +330,8 @@ _Genomics and bioinformatics tools focused on microorganisms._
 - **[fq](https://github.com/stjude-rust-labs/fq)** — Command-line utility for manipulating Illumina FASTQ files. `🟡 Maintained` `★ 107`
 - **[fqgrep](https://github.com/fulcrumgenomics/fqgrep)** — Grep-like search over FASTQ files. `🟡 Maintained` `★ 103`
 - **[granges](https://github.com/vsbuffalo/granges)** — Library and CLI for genomic ranges and associated data. `🔴 Inactive` `★ 102`
-- **[sracha-rs](https://github.com/rnabioco/sracha-rs)** — Rust-based helpers around NCBI SRA tools. `🟢 Active` `★ 91`
-- **[fqtk](https://github.com/fulcrumgenomics/fqtk)** — Fast FASTQ sample demultiplexing. `🟢 Active` `★ 72`
+- **[sracha-rs](https://github.com/rnabioco/sracha-rs)** — Rust-based helpers around NCBI SRA tools. `🟢 Active` `★ 94`
+- **[fqtk](https://github.com/fulcrumgenomics/fqtk)** — Fast FASTQ sample demultiplexing. `🟢 Active` `★ 73`
 - **[gia](https://github.com/noamteyssier/gia)** — Genomic interval arithmetic on the command line. `🔴 Inactive` `★ 69`
 - **[fgumi](https://github.com/fulcrumgenomics/fgumi)** — High-performance UMI processing for NGS data. `🟢 Active` `★ 67`
 - **[RastQC](https://github.com/Huang-lab/RastQC)** — High-throughput sequencing quality control covering short and long reads. `🟢 Active` `★ 62` · [DOI: 10.64898/2026.03.31.715630](https://www.biorxiv.org/content/10.64898/2026.03.31.715630)
@@ -379,8 +379,8 @@ Python packages and hybrid ecosystems accelerated by high-performance Rust cores
 
 ## 📚 Learning Resources
 
-- **[awesome-rust](https://github.com/rust-unofficial/awesome-rust)** — General awesome list for Rust, including a short Bioinformatics section. `🟢 Active` `★ 61967`
-- **[Awesome Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics)** — Language-agnostic curated list of bioinformatics software. `🟢 Active` `★ 4407`
+- **[awesome-rust](https://github.com/rust-unofficial/awesome-rust)** — General awesome list for Rust, including a short Bioinformatics section. `🟢 Active` `★ 62009`
+- **[Awesome Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics)** — Language-agnostic curated list of bioinformatics software. `🟢 Active` `★ 4409`
 - **[rust-in-bioinformatics](https://github.com/sharkLoc/rust-in-bioinformatics)** — Collection of genomics software tools written in Rust. `🟢 Active` `★ 147`
 - **[Rust-Bio documentation](https://rust-bio.github.io/)** — Project site and documentation for the Rust-Bio ecosystem. `🔴 Inactive` `★ 1`
 
